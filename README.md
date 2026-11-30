@@ -2,7 +2,7 @@
 
 Test design, execution and defect reporting for the SauceDemo (Swag Labs) e-commerce application.
 
-**[Test documentation - Google Sheet]([GOOGLE_SHEET_LINK](https://docs.google.com/spreadsheets/d/1C6jNAXJHO4-0IR3k3D8wS6TZb0cBHPvHVMQXHIwWEpE/edit?usp=sharing))**
+**[Test documentation - Google Sheet](https://docs.google.com/spreadsheets/d/1C6jNAXJHO4-0IR3k3D8wS6TZb0cBHPvHVMQXHIwWEpE/edit?usp=sharing)**
 
 ## At a Glance
 

@@ -2,7 +2,7 @@
 
 Test design, execution and defect reporting for the SauceDemo (Swag Labs) e-commerce application.
 
-**[Test documentation - Google Sheet](https://docs.google.com/spreadsheets/d/1C6jNAXJHO4-0IR3k3D8wS6TZb0cBHPvHVMQXHIwWEpE/edit?usp=sharing)**
+**[Test documentation - Google Sheet](https://docs.google.com/spreadsheets/d/1JV-GAgaLCNFVgcplmMK99Pn2RM4DGXqXP4wtq2A6CHI/edit?usp=sharing)**
 
 ## At a Glance
 
@@ -81,6 +81,8 @@ Pass rate: 84.5% of executed test cases.
 
 20 defects logged, all Open: **3 Critical, 12 Major, 4 Minor, 1 Trivial.** Each defect has numbered steps to reproduce, expected and actual results, severity, priority, test user and browser. Screenshots and screen recordings are linked in the Evidence Link column of the Bugs sheet.
 
+**[Defects Evidence - Google Drive](https://drive.google.com/drive/folders/1xhWDVhYN2PmagpCDFDh7rNrAlvwLqLmZ?usp=sharing)**
+
 Notable findings:
 
 - `BUG-012` (Critical): `problem_user` cannot type in the Last Name field, so checkout cannot be completed.
@@ -102,9 +104,7 @@ saucedemo-manual-testing/
 |-- README.md
 |-- test-documentation/
 |   `-- SauceDemo_Manual_Testing_Workbook.xlsx
-`-- evidence/
-    |-- screenshots/    (named by Bug ID, e.g. BUG-001.png)
-    `-- videos/         (named by Bug ID, e.g. BUG-003.mp4)
+
 ```
 
 The workbook contains seven sheets: Project Info, Summary, Test Cases, Test Data, Bugs, Smoke Test and Regression.

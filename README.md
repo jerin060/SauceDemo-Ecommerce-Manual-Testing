@@ -111,7 +111,7 @@ The workbook contains seven sheets: Project Info, Summary, Test Cases, Test Data
 
 ## Contact
 
-**Jarin Akther** - QA Engineer
+**Jarin Akther** - SQA Engineer
 
 <div>
   
